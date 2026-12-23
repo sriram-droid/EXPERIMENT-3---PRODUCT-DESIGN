@@ -1,45 +1,45 @@
 # EXPERIMENT-3---PRODUCT-DESIGN
 
+
 AIM : 
 
-TO DISIGN THE GIVEN PRODUCT IN 3D ENVIRONMENT 
+TO DESIGN THE PRODUCT DESIGN IN 3D ENVIRONMENT
 
-CIRCUIT DIAGRAM
+Circuit diagram 
 
-<img width="1371" height="947" alt="image" src="https://github.com/user-attachments/assets/605c43c9-067d-4d6e-8632-2ea92999a936" />
+<img width="531" height="376" alt="749241332-6f3b70fb-810a-418a-b4b6-d72de07b39a5" src="https://github.com/user-attachments/assets/fd59ed5e-7da7-43d8-b060-33e7bf364ff0" />
 
-Procedure
+
+Procedure 
 
 Open CATIA 3DEXPERIENCE and select the Part Design application.
 
 Create a new part and select the XY plane to start the sketch.
 
-Draw the main base profile using the given dimensions of 203 mm width and 190 mm length.
+Draw the main front profile of the component using the given dimensions (140 mm × 60 mm).
 
-Use the Pad command to create the base with the required thickness.
+Create the upper circular portion with an outer radius of 35 mm and an inner hole of 40 mm diameter.
 
-Create the upper rectangular portion with dimensions 60 mm × 50 mm using Sketcher.
+Use the Pad command to create the main body with the required thickness of 30 mm.
 
-Use the Pad command to create the raised rectangular portion.
+Create two circular holes of 10 mm diameter on the front base portion using the Pocket command.
 
-Draw three rectangular profiles on the front face according to the given dimensions.
+Draw two rectangular profiles at the bottom portion according to the given dimensions.
 
-Use the Pocket command to create three through holes.
+Use the Pad command to create the two projecting support arms.
 
-Create the required side cut-outs using the Sketcher and Pocket commands.
+Create circular holes of 10 mm diameter at the ends of both projecting arms using the Pocket command.
 
-Add the rectangular frame structure on the upper portion using Pad and Pocket commands.
+Apply the required inclined shapes to the projecting arms according to the side view.
 
-Maintain the specified dimensions, including 142.5 mm, 63 mm, 30.25 mm and 20 mm.
+Maintain the specified dimensions and spacing as shown in the engineering drawing.
 
-Check all dimensions and ensure that the three holes and rectangular openings are properly created.
-
-Save the completed 3D model.
+Check all dimensions and save the completed 3D model.
 
 Output
+<img width="1917" height="988" alt="Screenshot 2026-12-10 091405" src="https://github.com/user-attachments/assets/65e5799f-01fb-4a76-9027-5d7afe97e5f8" />
 
-<img width="1917" height="985" alt="Screenshot 2026-12-10 091119" src="https://github.com/user-attachments/assets/37cf0a5f-6506-44bb-8537-579056eaef10" />
 
 Result
 
-Thus, the 3 Pin Wire Connector was successfully modelled in CATIA 3DEXPERIENCE using Sketcher, Pad and Pocket commands according to the given engineering drawing
+Thus, the given mechanical component was successfully modelled in CATIA 3DEXPERIENCE using Sketcher, Pad and Pocket commands according to the given engineering drawing.
